@@ -1,0 +1,39 @@
+Portuguese AI QA Translation Practice
+
+Instructions:
+- Translate each Portuguese sentence into English.
+- Then translate the English sentence back into Portuguese.
+- Focus on AI, machine learning, and question-answering vocabulary.
+- Review both translations for accuracy and natural phrasing.
+
+1. A plataforma usa um modelo de linguagem para responder perguntas sobre documentação de API.
+2. O sistema de QA extrai informações relevantes de manuais técnicos e fornece respostas precisas.
+3. Precisamos treinar o chatbot com exemplos de perguntas e respostas em português.
+4. A arquitetura combina embeddings de texto com busca semântica para encontrar conteúdos relevantes.
+5. A ferramenta detecta intenções do usuário e gera explicações claras usando linguagem natural.
+6. Este dataset inclui perguntas comuns sobre políticas de privacidade e segurança de dados.
+7. O assistente virtual utiliza filtros de contexto para evitar respostas incorretas ou ambíguas.
+8. A integração da API permite enviar consultas e receber respostas em tempo real.
+9. A avaliação do modelo considera precisão, fluidez e adequação ao domínio de IA.
+10. A equipe revisa as respostas geradas para melhorar a qualidade do sistema de QA.
+11. O feedback do avaliador inclui observações sobre erros de personalização e suposições inválidas.
+12. Um bom comentário destaca quando a resposta está bem fundamentada e quando parece inventar detalhes.
+13. A tarefa pede que compare duas respostas lado a lado e escolha qual opção é mais clara.
+14. Ao revisar traduções, observe tanto o conteúdo quanto o estilo e a naturalidade em português.
+
+Vocabulary Focus:
+- modelo de linguagem = language model
+- perguntas e respostas = question answering / QA
+- busca semântica = semantic search
+- embeddings de texto = text embeddings
+- intenção do usuário = user intent
+- consultas em tempo real = real-time queries
+- precisão = accuracy
+- fluidez = fluency
+- domínio de IA = AI domain
+- contexto = context
+
+Challenge:
+- Rewrite sentence 4 in Portuguese using a synonym for "relevantes".
+- Translate sentence 5 into English and then explain the meaning of "filtros de contexto" in Portuguese.
+- Create one additional AI-related QA sentence in Portuguese and translate it to English.
